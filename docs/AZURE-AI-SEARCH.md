@@ -58,7 +58,7 @@ services:
 Then set the values in your `.env`:
 
 ```bash
-AZURE_AI_SEARCH_ENDPOINT=https://civala-search.search.windows.net
+AZURE_AI_SEARCH_ENDPOINT=https://your-service.search.windows.net
 AZURE_AI_SEARCH_API_KEY=your-query-key-here
 AZURE_AI_SEARCH_INDEX_NAME=documents
 AZURE_AI_SEARCH_SEMANTIC_CONFIG=my-semantic-config
